@@ -14,7 +14,7 @@ para subir los cambios realizados:
 - git add [--a][-A][ArchivoASubir]
 - git commit -m "mensaje -Autor(es)"
 - git pull (trae los cambios)
-- git push [-u (la 1ra vez para grabar los datos de usuario y contraseña)](sube los cambios)
+- git push [-u (la 1ra vez para grabar los datos de usuario y contraseña). ](sube los cambios)
 
 
 
